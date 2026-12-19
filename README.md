@@ -1,6 +1,6 @@
 # Risk Drift Analyzer
 
-**Live app:** LIVE_LINK_PLACEHOLDER
+**Live app:** https://risk-drift-analyzer-kamil.streamlit.app
 
 Upload a patient risk CSV and press **Analyze & Generate Report**. The app cleans the file, scores every patient with a
 pre-trained logistic regression (statsmodels `Logit`), runs the **Legit Check** (is a change in risk *data drift* or
