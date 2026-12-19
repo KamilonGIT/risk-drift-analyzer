@@ -1,0 +1,10 @@
+# Tested together on Python 3.11.15 (and 3.13) - pick Python 3.11 in Streamlit Cloud "Advanced settings".
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.4.6
+scipy==1.17.1
+statsmodels==0.15.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+fpdf2==2.9.0
+# NOTE: do NOT add the old "fpdf" package - it shares the import name with fpdf2 and breaks it.
